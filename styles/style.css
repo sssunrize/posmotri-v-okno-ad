@@ -76,7 +76,7 @@ ol {
 }
 
 .result__video {
-  position: absolute;
+  display: block;
   object-fit: fill;
   height: 100%;
   width: 100%;
@@ -303,7 +303,7 @@ ol {
 /* Невидимка */
 
 .visually-hidden {
-  position: fixed;
+  position: absolute;
   inline-size: 1px;
   block-size: 1px;
   overflow: hidden;
